@@ -1,0 +1,7 @@
+dispatch
+dispatch.exe
+student_tests
+student_tests.exe
+*.o
+*.dSYM/
+.DS_Store
